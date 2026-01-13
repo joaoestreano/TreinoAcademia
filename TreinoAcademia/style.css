@@ -1,0 +1,452 @@
+/* style.css - ATUALIZADO */
+:root {
+    --primary: #4a6fa5;
+    --secondary: #166088;
+    --accent: #ff6b6b;
+    --light: #f8f9fa;
+    --dark: #343a40;
+    --success: #4CAF50;
+    --warning: #FF9800;
+    --danger: #E91E63;
+    --info: #2196F3;
+    --purple: #9C27B0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid var(--primary);
+}
+
+header h1 {
+    color: var(--primary);
+    margin-bottom: 10px;
+    font-size: 2.2rem;
+}
+
+header h1 i {
+    margin-right: 10px;
+}
+
+.subtitle {
+    color: var(--secondary);
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.controls {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+}
+
+.day-selector {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+    justify-content: center;
+}
+
+.day-btn {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: #e9ecef;
+    color: var(--dark);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    flex: 1;
+    min-width: 150px;
+    max-width: 200px;
+    font-size: 0.9rem;
+}
+
+.day-btn:hover {
+    background-color: #d0d7e0;
+    transform: translateY(-2px);
+}
+
+.day-btn.active {
+    background-color: var(--primary);
+    color: white;
+}
+
+.timer-container {
+    text-align: center;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 20px;
+    border: 2px solid #e9ecef;
+}
+
+.timer-display {
+    font-size: 4rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 20px;
+    font-family: 'Courier New', monospace;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.timer-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.timer-btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 120px;
+}
+
+.timer-btn i {
+    font-size: 1.1rem;
+}
+
+#start-timer {
+    background-color: var(--success);
+    color: white;
+}
+
+#pause-timer {
+    background-color: var(--warning);
+    color: white;
+}
+
+#reset-timer {
+    background-color: var(--danger);
+    color: white;
+}
+
+.timer-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.timer-settings {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.timer-settings label {
+    font-weight: 600;
+    color: var(--dark);
+}
+
+#rest-time {
+    padding: 8px 12px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    width: 80px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.workout-day {
+    display: none;
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+}
+
+.workout-day.active {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.workout-day h2 {
+    color: var(--primary);
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.workout-info {
+    background-color: #f8f9fa;
+    border-left: 4px solid var(--primary);
+    padding: 15px;
+    margin-bottom: 25px;
+    border-radius: 0 6px 6px 0;
+}
+
+.workout-info p {
+    margin-bottom: 5px;
+}
+
+.workout-section {
+    margin-bottom: 30px;
+}
+
+.workout-section h3 {
+    color: var(--secondary);
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px dashed #e9ecef;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.superset, .circuit-info {
+    background-color: #f0f7ff;
+    border-left: 4px solid var(--info);
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 0 6px 6px 0;
+}
+
+.superset h4 {
+    color: var(--info);
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.superset-info {
+    background-color: #f0f7ff;
+    border-left: 4px solid var(--info);
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 0 6px 6px 0;
+    font-style: italic;
+}
+
+.circuit-info {
+    background-color: #fff8e1;
+    border-left: 4px solid var(--warning);
+}
+
+.exercises {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.exercise {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid var(--info);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.exercise:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.exercise-img {
+    flex: 1;
+    min-width: 300px;
+    max-width: 400px;
+}
+
+.exercise-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.exercise-info {
+    flex: 2;
+    min-width: 300px;
+}
+
+.exercise-info h4 {
+    color: var(--dark);
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.exercise-info p {
+    margin-bottom: 8px;
+}
+
+.exercise-info.full-width {
+    width: 100%;
+}
+
+.cardio-list {
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.cardio-list li {
+    margin-bottom: 8px;
+}
+
+.rest-info {
+    background-color: #e8f4fd;
+    border-left: 4px solid var(--info);
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 0 6px 6px 0;
+    font-weight: 600;
+}
+
+.image-instructions {
+    background-color: #fff8e1;
+    border-left: 4px solid var(--warning);
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 0 6px 6px 0;
+}
+
+.image-instructions h3 {
+    color: var(--warning);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.image-instructions ol {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.image-instructions li {
+    margin-bottom: 8px;
+}
+
+.image-instructions code {
+    background-color: #f1f1f1;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+}
+
+footer {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 2px solid #e9ecef;
+}
+
+.tips {
+    background-color: #e8f5e9;
+    border-left: 4px solid var(--success);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 0 6px 6px 0;
+}
+
+.tips h3 {
+    color: var(--success);
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tips ul {
+    margin-left: 20px;
+}
+
+.tips li {
+    margin-bottom: 8px;
+}
+
+.footer-note {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    padding-top: 15px;
+    border-top: 1px solid #e9ecef;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    
+    header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .day-selector {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .day-btn {
+        width: 100%;
+        max-width: 100%;
+        font-size: 0.85rem;
+        padding: 10px 12px;
+    }
+    
+    .timer-display {
+        font-size: 3rem;
+    }
+    
+    .timer-controls {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .timer-btn {
+        width: 100%;
+        max-width: 250px;
+    }
+    
+    .exercise {
+        flex-direction: column;
+    }
+    
+    .exercise-img, .exercise-info {
+        min-width: 100%;
+        max-width: 100%;
+    }
+}

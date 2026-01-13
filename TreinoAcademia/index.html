@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plano de Treino - Secagem e Fortalecimento</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-dumbbell"></i> Plano de Treino - Secagem e Fortalecimento</h1>
+            <p class="subtitle">40 minutos diários • Queima de gordura • Ganho de força</p>
+        </header>
+
+        <div class="controls">
+            <div class="day-selector">
+                <button class="day-btn active" data-day="monday">Segunda - Casa</button>
+                <button class="day-btn" data-day="tuesday">Terça - Academia</button>
+                <button class="day-btn" data-day="wednesday">Quarta - Academia</button>
+                <button class="day-btn" data-day="thursday">Quinta - Academia</button>
+                <button class="day-btn" data-day="friday">Sexta - Academia</button>
+                <button class="day-btn" data-day="home">Opções Casa</button>
+            </div>
+            
+            <div class="timer-container">
+                <div class="timer-display">
+                    <span id="minutes">00</span>:<span id="seconds">00</span>
+                </div>
+                <div class="timer-controls">
+                    <button id="start-timer" class="timer-btn"><i class="fas fa-play"></i> Iniciar</button>
+                    <button id="pause-timer" class="timer-btn"><i class="fas fa-pause"></i> Pausar</button>
+                    <button id="reset-timer" class="timer-btn"><i class="fas fa-redo"></i> Resetar</button>
+                </div>
+                <div class="timer-settings">
+                    <label for="rest-time">Tempo de descanso (segundos):</label>
+                    <input type="number" id="rest-time" min="10" max="180" value="45">
+                </div>
+            </div>
+        </div>
+
+        <main>
+            <!-- Segunda-feira - Treino em Casa -->
+            <div class="workout-day active" id="monday">
+                <h2><i class="fas fa-home"></i> Segunda - Full Body + Cardio (Casa)</h2>
+                <div class="workout-info">
+                    <p><strong>Duração:</strong> 40 minutos</p>
+                    <p><strong>Objetivo:</strong> Gasto calórico alto + fortalecimento geral</p>
+                    <p><strong>Descanso:</strong> 30-45s entre exercícios</p>
+                </div>
+                
+                <div class="workout-section">
+                    <h3><i class="fas fa-fire"></i> Aquecimento – 5 min</h3>
+                    <div class="exercises">
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/jumping-jack-800.jpg" alt="Polichinelo">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Polichinelo</h4>
+                                <p><strong>Duração:</strong> 1 minuto</p>
+                                <p><strong>Descrição:</strong> Movimento completo de corpo para aquecimento geral</p>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+                <div class="workout-section">
+                    <h3><i class="fas fa-dumbbell"></i> Treino Principal (3-4 voltas)</h3>
+                    <div class="exercises">
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/agachamento-sumo.gif" alt="Agachamento">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Agachamento</h4>
+                                <p><strong>Repetições:</strong> 20</p>
+                                <p><strong>Descrição:</strong> Mantenha as costas retas e desça até os quadris ficarem paralelos ao chão</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/pushup.gif" alt="Flexão de braço">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Flexão de braço (joelhos se precisar)</h4>
+                                <p><strong>Repetições:</strong> 10-15</p>
+                                <p><strong>Descrição:</strong> Mantenha o corpo alinhado durante todo o movimento</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/afundo_75588.webp" alt="Afundo alternado">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Afundo alternado</h4>
+                                <p><strong>Repetições:</strong> 12 cada perna</p>
+                                <p><strong>Descrição:</strong> Mantenha o tronco ereto e desça até o joelho de trás quase tocar o chão</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/prancha-1.jpg" alt="Prancha">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Prancha</h4>
+                                <p><strong>Duração:</strong> 30-40 segundos</p>
+                                <p><strong>Descrição:</strong> Mantenha o corpo reto como uma tábua, contraindo abdômen e glúteos</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/burpee-squat.gif" alt="Burpee">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Burpee</h4>
+                                <p><strong>Repetições:</strong> 8-12</p>
+                                <p><strong>Descrição:</strong> Exercício completo que trabalha corpo inteiro</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="workout-section">
+                    <h3><i class="fas fa-stopwatch"></i> Finalizador – Tabata (5 min)</h3>
+                    <div class="exercises">
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="https://via.placeholder.com/300x200/9C27B0/FFFFFF?text=Tabata+Polichinelo" alt="Tabata polichinelo">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Tabata: 20s polichinelo / 10s descanso (8 rounds)</h4>
+                                <p><strong>Duração:</strong> 5 minutos</p>
+                                <p><strong>Descrição:</strong> Protocolo de alta intensidade para maximizar o gasto calórico</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Terça-feira - Academia -->
+            <div class="workout-day" id="tuesday">
+                <h2><i class="fas fa-dumbbell"></i> Terça - Pernas + Core (Academia)</h2>
+                <div class="workout-info">
+                    <p><strong>Duração:</strong> 40 minutos</p>
+                    <p><strong>Objetivo:</strong> Fortalecimento de pernas e core</p>
+                    <p><strong>Descanso:</strong> 45-60s entre séries</p>
+                </div>
+                
+                <div class="workout-section">
+                    <h3><i class="fas fa-fire"></i> Aquecimento – 5 min</h3>
+                    <div class="exercises">
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/noticia_152063650867f533f3ebdc2.webp" alt="Bike ou esteira">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Bike ou esteira leve</h4>
+                                <p><strong>Duração:</strong> 5 minutos</p>
+                                <p><strong>Descrição:</strong> Atividade cardiovascular leve para aquecer o corpo</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="workout-section">
+                    <h3><i class="fas fa-dumbbell"></i> Treino Principal - Pernas</h3>
+                    <div class="exercises">
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/agachamento-smith_75591.webp" alt="Agachamento livre">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Agachamento livre ou no Smith</h4>
+                                <p><strong>Séries x Repetições:</strong> 4x10-12</p>
+                                <p><strong>Descrição:</strong> Foco na técnica e amplitude completa de movimento</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/leg-press_75589.webp" alt="Leg Press">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Leg Press</h4>
+                                <p><strong>Séries x Repetições:</strong> 3x12</p>
+                                <p><strong>Descrição:</strong> Ajuste o assento para manter os joelhos alinhados</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/cadeira-flexora.gif" alt="Mesa flexora">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Cadeira flexora</h4>
+                                <p><strong>Séries x Repetições:</strong> 3x12</p>
+                                <p><strong>Descrição:</strong> Trabalha os isquiotibiais (posterior de coxa)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/cadeira-extensora_75064.webp" alt="Cadeira extensora">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Cadeira extensora</h4>
+                                <p><strong>Séries x Repetições:</strong> 3x12 (drop set na última)</p>
+                                <p><strong>Descrição:</strong> Isola o quadríceps. Na última série, faça drop set</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="workout-section">
+                    <h3><i class="fas fa-heartbeat"></i> Core</h3>
+                    <div class="exercises">
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/lying-leg-raise-800.jpg" alt="Elevação de pernas">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Elevação de pernas</h4>
+                                <p><strong>Séries x Repetições:</strong> 3x12</p>
+                                <p><strong>Descrição:</strong> Deitado de costas, eleve as pernas mantendo o controle</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/prancha-1.jpg" alt="Prancha">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Prancha</h4>
+                                <p><strong>Séries x Duração:</strong> 3x40s</p>
+                                <p><strong>Descrição:</strong> Mantenha o corpo alinhado, contraindo abdômen</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quarta-feira - Academia -->
+            <div class="workout-day" id="wednesday">
+                <h2><i class="fas fa-dumbbell"></i> Quarta - Peito + Ombro + Tríceps (Academia)</h2>
+                <div class="workout-info">
+                    <p><strong>Duração:</strong> 40 minutos</p>
+                    <p><strong>Objetivo:</strong> Supersets para máximo estímulo metabólico</p>
+                    <p><strong>Descanso:</strong> 30-45s entre supersets</p>
+                </div>
+                
+                <div class="workout-section">
+                    <h3><i class="fas fa-sync-alt"></i> Supersets</h3>
+                    <div class="superset-info">
+                        <p><strong>Instrução:</strong> Execute os dois exercícios do superset sem descanso entre eles. Descanse apenas após completar o par.</p>
+                    </div>
+                    
+                    <div class="superset">
+                        <h4>Superset 1: Peito</h4>
+                        <div class="exercises">
+                            <div class="exercise">
+                                <div class="exercise-img">
+                                    <!-- INSIRA SUA IMAGEM AQUI -->
+                                    <img src="./img/barbell-bench-press.gif" alt="Supino reto">
+                                </div>
+                                <div class="exercise-info">
+                                    <h4>Supino reto</h4>
+                                    <p><strong>Séries x Repetições:</strong> 3x10</p>
+                                    <p><strong>Descrição:</strong> Controle a descida e empurre com força</p>
+                                </div>
+                            </div>
+                            
+                            <div class="exercise">
+                                <div class="exercise-img">
+                                    <!-- INSIRA SUA IMAGEM AQUI -->
+                                    <img src="./img/pushup.gif" alt="Flexão de braço">
+                                </div>
+                                <div class="exercise-info">
+                                    <h4>Flexão de braço</h4>
+                                    <p><strong>Séries x Repetições:</strong> 3x até falhar</p>
+                                    <p><strong>Descrição:</strong> Após o supino, vá direto para flexões</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="superset">
+                        <h4>Superset 2: Ombros</h4>
+                        <div class="exercises">
+                            <div class="exercise">
+                                <div class="exercise-img">
+                                    <!-- INSIRA SUA IMAGEM AQUI -->
+                                    <img src="./img/desenvolvimento-para-ombros-com-halteres.gif" alt="Desenvolvimento com halteres">
+                                </div>
+                                <div class="exercise-info">
+                                    <h4>Desenvolvimento com halteres</h4>
+                                    <p><strong>Séries x Repetições:</strong> 3x10</p>
+                                    <p><strong>Descrição:</strong> Sentado ou em pé, eleve os halteres acima da cabeça</p>
+                                </div>
+                            </div>
+                            
+                            <div class="exercise">
+                                <div class="exercise-img">
+                                    <!-- INSIRA SUA IMAGEM AQUI -->
+                                    <img src="./img/dumbbell-stiff-leg-deadlift.gif" alt="Elevação lateral">
+                                </div>
+                                <div class="exercise-info">
+                                    <h4>Elevação lateral</h4>
+                                    <p><strong>Séries x Repetições:</strong> 3x12</p>
+                                    <p><strong>Descrição:</strong> Com halteres, eleve os braços lateralmente até altura dos ombros</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="superset">
+                        <h4>Superset 3: Tríceps</h4>
+                        <div class="exercises">
+                            <div class="exercise">
+                                <div class="exercise-img">
+                                    <!-- INSIRA SUA IMAGEM AQUI -->
+                                    <img src="./img/triceps-puxada-no-pulley-com-corda.gif" alt="Tríceps corda">
+                                </div>
+                                <div class="exercise-info">
+                                    <h4>Tríceps corda</h4>
+                                    <p><strong>Séries x Repetições:</strong> 3x12</p>
+                                    <p><strong>Descrição:</strong> Na polia alta, estenda os braços separando a corda</p>
+                                </div>
+                            </div>
+                            
+                            <div class="exercise">
+                                <div class="exercise-img">
+                                    <!-- INSIRA SUA IMAGEM AQUI -->
+                                    <img src="./img/triceps-banco.gif" alt="Tríceps banco">
+                                </div>
+                                <div class="exercise-info">
+                                    <h4>Tríceps banco</h4>
+                                    <p><strong>Séries x Repetições:</strong> 3x12</p>
+                                    <p><strong>Descrição:</strong> Mergulho entre bancos ou usando apenas um banco</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="workout-section">
+                    <h3><i class="fas fa-heartbeat"></i> Final</h3>
+                    <div class="exercises">
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/abdominal-maquina.gif" alt="Abdominal máquina">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Abdominal máquina ou crunch</h4>
+                                <p><strong>Séries x Repetições:</strong> 3x15</p>
+                                <p><strong>Descrição:</strong> Foco na contração abdominal, sem puxar o pescoço</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quinta-feira - Academia -->
+            <div class="workout-day" id="thursday">
+                <h2><i class="fas fa-dumbbell"></i> Quinta - Costas + Bíceps + Cardio (Academia)</h2>
+                <div class="workout-info">
+                    <p><strong>Duração:</strong> 40 minutos</p>
+                    <p><strong>Objetivo:</strong> Força de costas e bíceps + cardio pós-treino</p>
+                    <p><strong>Descanso:</strong> 45-60s entre séries</p>
+                </div>
+                
+                <div class="workout-section">
+                    <h3><i class="fas fa-dumbbell"></i> Treino - Costas</h3>
+                    <div class="exercises">
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/puxada-frontal_75625.webp" alt="Puxada frente">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Puxada frente</h4>
+                                <p><strong>Séries x Repetições:</strong> 4x10</p>
+                                <p><strong>Descrição:</strong> Puxe a barra em direção ao peito, mantendo as costas arqueadas</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/remada_75619.webp" alt="Remada baixa">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Remada baixa</h4>
+                                <p><strong>Séries x Repetições:</strong> 3x12</p>
+                                <p><strong>Descrição:</strong> Puxe o pegador em direção ao abdômen, contraindo as escápulas</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/remada-curvada-com-barra.gif" alt="Remada curvada">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Remada curvada</h4>
+                                <p><strong>Séries x Repetições:</strong> 3x10</p>
+                                <p><strong>Descrição:</strong> Com barra ou halteres, mantenha a coluna reta ao puxar</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="workout-section">
+                    <h3><i class="fas fa-sync-alt"></i> Bíceps (bi-set)</h3>
+                    <div class="superset-info">
+                        <p><strong>Instrução:</strong> Execute os dois exercícios sem descanso entre eles.</p>
+                    </div>
+                    
+                    <div class="exercises">
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/dumbbell-biceps-curl.gif" alt="Rosca direta">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Rosca direta</h4>
+                                <p><strong>Séries x Repetições:</strong> 3x10</p>
+                                <p><strong>Descrição:</strong> Com barra reta ou W, faça a flexão de cotovelos</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/Rosca-Alternada-com-Halteres.gif" alt="Rosca alternada">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Rosca alternada</h4>
+                                <p><strong>Séries x Repetições:</strong> 3x10 cada braço</p>
+                                <p><strong>Descrição:</strong> Com halteres, faça rosca alternada com boa amplitude</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="workout-section">
+                    <h3><i class="fas fa-running"></i> Cardio</h3>
+                    <div class="exercises">
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/noticia_152063650867f533f3ebdc2.webp" alt="Esteira ou bike">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Esteira ou bike</h4>
+                                <p><strong>Duração:</strong> 8-10 minutos</p>
+                                <p><strong>Intensidade:</strong> Ritmo moderado a forte</p>
+                                <p><strong>Descrição:</strong> Cardio pós-treino para aumentar gasto calórico</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sexta-feira - Academia -->
+            <div class="workout-day" id="friday">
+                <h2><i class="fas fa-bolt"></i> Sexta - Metabólico + Full Body (Academia)</h2>
+                <div class="workout-info">
+                    <p><strong>Duração:</strong> 40 minutos</p>
+                    <p><strong>Objetivo:</strong> Circuito de alta intensidade para queima calórica máxima</p>
+                    <p><strong>Descanso:</strong> 1 minuto entre voltas</p>
+                </div>
+                
+                <div class="workout-section">
+                    <h3><i class="fas fa-redo"></i> Circuito (4 voltas)</h3>
+                    <div class="circuit-info">
+                        <p><strong>Instrução:</strong> Execute todos os exercícios em sequência, sem descanso entre eles. Descanse 1 minuto após completar todos os exercícios (1 volta completa). Repita por 4 voltas.</p>
+                    </div>
+                    
+                    <div class="exercises">
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/KB_SWING.gif" alt="Kettlebell swing">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Kettlebell swing ou levantamento terra</h4>
+                                <p><strong>Repetições:</strong> 15</p>
+                                <p><strong>Descrição:</strong> Use o impulso do quadril, não dos braços</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/db-push-press.gif" alt="Push press">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Push press</h4>
+                                <p><strong>Repetições:</strong> 10</p>
+                                <p><strong>Descrição:</strong> Com barra ou halteres, use as pernas para ajudar no desenvolvimento</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/jump-squat.gif" alt="Box jump">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Box jump ou agachamento explosivo</h4>
+                                <p><strong>Repetições:</strong> 12</p>
+                                <p><strong>Descrição:</strong> Salte sobre o box ou faça agachamentos com salto</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/battle_rope_training.webp" alt="Battle rope">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Battle rope ou corda</h4>
+                                <p><strong>Duração:</strong> 30 segundos</p>
+                                <p><strong>Descrição:</strong> Ondulação intensa com as cordas para trabalho metabólico</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/Abdominal-infra-solo.gif" alt="Abdominal infra">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Abdominal infra</h4>
+                                <p><strong>Repetições:</strong> 15</p>
+                                <p><strong>Descrição:</strong> Elevação de pernas ou joelhos em direção ao peito</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Opções para fazer em casa -->
+            <div class="workout-day" id="home">
+                <h2><i class="fas fa-home"></i> Opções Extras para Fazer em Casa</h2>
+                <div class="workout-info">
+                    <p><strong>Quando faltar à academia:</strong> Escolha uma das opções abaixo</p>
+                </div>
+                
+                <div class="workout-section">
+                    <h3><i class="fas fa-fire"></i> Opção 1 – HIIT 30–40 min</h3>
+                    <div class="circuit-info">
+                        <p><strong>Protocolo:</strong> 30s ON / 15s OFF • 4–6 voltas</p>
+                    </div>
+                    
+                    <div class="exercises">
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/jump-squat.gif" alt="Agachamento com salto">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Agachamento com salto</h4>
+                                <p><strong>Tempo:</strong> 30 segundos ativo</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/pushup.gif" alt="Flexão">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Flexão</h4>
+                                <p><strong>Tempo:</strong> 30 segundos ativo</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/anim-mountain-climbers.gif" alt="Mountain climber">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Mountain climber</h4>
+                                <p><strong>Tempo:</strong> 30 segundos ativo</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/afundo_75588.webp" alt="Afundo">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Afundo</h4>
+                                <p><strong>Tempo:</strong> 30 segundos ativo</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/burpee-squat.gif" alt="Burpee">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Burpee</h4>
+                                <p><strong>Tempo:</strong> 30 segundos ativo</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="workout-section">
+                    <h3><i class="fas fa-dumbbell"></i> Opção 2 – Força sem equipamentos</h3>
+                    <div class="exercises">
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/single-leg-squat-pistol-male.gif" alt="Agachamento unilateral">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Agachamento unilateral (pistol assistido)</h4>
+                                <p><strong>Repetições:</strong> 8-10 cada perna</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/pushup.gif" alt="Flexão lenta">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Flexão lenta (3s descida)</h4>
+                                <p><strong>Repetições:</strong> 8-12</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/exercicios-para-posterior-de-coxa_74215.webp" alt="Ponte de glúteo">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Ponte de glúteo</h4>
+                                <p><strong>Repetições:</strong> 15-20</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/prancha-lateral.gif" alt="Prancha lateral">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Prancha lateral</h4>
+                                <p><strong>Duração:</strong> 30s cada lado</p>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-img">
+                                <!-- INSIRA SUA IMAGEM AQUI -->
+                                <img src="./img/agachamento-na-parede-isometrico.webp" alt="Isometria na parede">
+                            </div>
+                            <div class="exercise-info">
+                                <h4>Isometria na parede</h4>
+                                <p><strong>Duração:</strong> 45-60 segundos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="workout-section">
+                    <h3><i class="fas fa-running"></i> Opção 3 – Cardio simples</h3>
+                    <div class="exercises">
+                        <div class="exercise">
+                            <div class="exercise-info full-width">
+                                <h4>Escolha uma das atividades abaixo por 20-30 minutos:</h4>
+                                <ul class="cardio-list">
+                                    <li><strong>Corrida</strong> - Ritmo moderado a forte</li>
+                                    <li><strong>Caminhada inclinada</strong> - Encontre uma ladeira ou use esteira com inclinação</li>
+                                    <li><strong>Corda</strong> - Pular corda tradicional ou simulação</li>
+                                    <li><strong>Subir escadas</strong> - Subir e descer escadas repetidamente</li>
+                                </ul>
+                                <p><strong>Duração:</strong> 20-30 minutos contínuos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </main>
+        
+        <footer>
+            <div class="tips">
+                <h3><i class="fas fa-lightbulb"></i> Dicas Importantes para "Secar"</h3>
+                <ul>
+                    <li><strong>Descanso curto:</strong> 30-60s entre séries (use o cronômetro acima!)</li>
+                    <li><strong>Carga moderada a alta:</strong> Sem treinar fofo! Desafie-se em cada série</li>
+                    <li><strong>Priorize proteína:</strong> Consuma em todas as refeições para manter massa muscular</li>
+                    <li><strong>Água + sono:</strong> Isso muda tudo! Durma 7-8h por noite e hidrate-se bem</li>
+                    <li><strong>Consistência:</strong> Mais importante que a intensidade é a regularidade</li>
+                </ul>
+            </div>
+            <p class="footer-note">Plano de treino adaptado para secar gordura enquanto fortalece - 40 minutos diários</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
